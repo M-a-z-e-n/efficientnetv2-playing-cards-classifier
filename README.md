@@ -15,6 +15,8 @@
 
 **+7.93% Top-1 gain** from frozen baseline to final model.
 
+![Training History](assets/training_history.png)
+
 ---
 
 ## Architecture
